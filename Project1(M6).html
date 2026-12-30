@@ -1,0 +1,128 @@
+
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>The Rustic Table | Restaurant</title>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: "Poppins", sans-serif;
+            background-color: #F5EBD5;
+        }
+
+        .navigation {
+            background-color: #142116;
+            padding: 18px 35px;
+            border-bottom: 3px solid #F5B323;
+        }
+
+        .brand-name {
+            color: #F5B323;
+            font-family: "Playfair Display", serif;
+            font-size: 30px;
+            font-weight: bold;
+            margin: 0;
+        }
+
+        .navigation-link {
+            text-decoration: none;
+            color: #F5EBD5;
+            font-size: 14px;
+            font-weight: 500;
+        }
+
+        .navigation-link:hover {
+            color: #F5B323;
+            text-decoration: none;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        .banner {
+            height: 650px;
+            background-image: url('bannerimage.jpg');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+
+        @media (max-width: 768px) {
+            .navigation {
+                padding: 15px;
+            }
+
+            .brand-name {
+                font-size: 22px;
+            }
+
+            .navigation-link {
+                font-size: 10px;
+            }
+
+            .banner {
+                height: 60vh;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <div class="container-fluid navigation">
+
+        <div class="row align-items-center">
+
+            <div class="col-4">
+                <h2 class="brand-name">The Rustic Table</h2>
+            </div>
+
+            <div class="col-8">
+
+                <div class="row text-center">
+
+                    <div class="col">
+                        <a href="#home" class="navigation-link">HOME</a>
+                    </div>
+
+                    <div class="col">
+                        <a href="#" class="navigation-link">MENU</a>
+                    </div>
+
+                    <div class="col">
+                        <a href="#" class="navigation-link">ABOUT</a>
+                    </div>
+
+                    <div class="col">
+                        <a href="#" class="navigation-link">RESERVATIONS</a>
+                    </div>
+
+                    <div class="col">
+                        <a href="#" class="navigation-link">CONTACT</a>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="banner" id="home"></div>
+
+</body>
+
+</html>
